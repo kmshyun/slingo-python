@@ -20,9 +20,10 @@ import argparse, sys, time, math
 from pathlib import Path
 import numpy as np, cv2
 
-BASE = Path("/Users/shkim/Desktop/2026 전국전람회/code/slingo_dataset_maker/dataset")
-MODELS = Path("/Users/shkim/Desktop/2026 전국전람회/code/slingo_dataset_maker/models")
-CKPT = Path("/Users/shkim/Desktop/2026 전국전람회/code/slingo_dataset_maker/checkpoints/best_lstm.pt")
+CODE_DIR = Path(__file__).resolve().parent.parent / "code"
+BASE = CODE_DIR / "dataset"
+MODELS = CODE_DIR / "models"
+CKPT = CODE_DIR / "checkpoints" / "best_lstm.pt"
 
 # --- collect.py 와 반드시 같아야 하는 검출/전처리 상수 ---
 DET_CONF = TRK_CONF = PRESENCE_CONF = 0.5

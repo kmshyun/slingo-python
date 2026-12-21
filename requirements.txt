@@ -1,0 +1,10 @@
+numpy
+opencv-python
+mediapipe>=0.10.20
+torch
+pillow
+ollama
+# fingerspelling/ 의 CNN 초기 실험에만 필요
+# tensorflow
+# torchvision
+# h5py
