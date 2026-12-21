@@ -5,7 +5,7 @@
 #       bash view.sh 안녕 --mirror 0        # 좌우반전 꺼서 비교
 WORD="${1:-안녕}"; shift 2>/dev/null
 BL="/Applications/Blender.app/Contents/MacOS/Blender"
-DIR="/Users/shkim/Desktop/2026 전국전람회/code/slingo_avatar"
+DIR="$(cd "$(dirname "$0")" && pwd)"
 VRM="$DIR/avatar/AvatarSample_B.vrm"
 echo "[$WORD] 씬 만드는 중..."
 "$BL" --background --python "$DIR/tools/bl_render_sign.py" -- \
