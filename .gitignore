@@ -22,5 +22,5 @@ debug_runtime/
 
 # ---- 대용량 원천 데이터(필요시 별도 보관) ----
 # 수집한 원본 프레임 이미지 모음 등
-knn_model/A/
-knn_model/A 2/
+fingerspelling/A/
+fingerspelling/A 2/

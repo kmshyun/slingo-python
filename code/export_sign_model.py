@@ -9,7 +9,7 @@ best_lstm.pt (PyTorch BiLSTMClassifier) -> 안드로이드 앱 asset 2개로 내
   * gate 순서(i,f,g,o) 는 PyTorch=Kotlin 동일
   * head.0=LayerNorm(2H) -> ln_w/ln_b, head.2=Linear(2H,C) -> fc_w/fc_b
 """
-import json, struct, unicodedata
+import json, os, struct, unicodedata
 from pathlib import Path
 
 import numpy as np
@@ -19,7 +19,8 @@ from torch.nn.utils.rnn import pack_padded_sequence
 
 ROOT = Path(__file__).resolve().parent
 CKPT = ROOT / "checkpoints" / "best_lstm.pt"
-ASSETS = Path("/Users/shkim/Desktop/SLingo/app/src/main/assets")
+# 앱 저장소(slingo-android)의 assets 폴더. 환경변수 SLINGO_ASSETS 로 바꿀 수 있다.
+ASSETS = Path(os.environ.get("SLINGO_ASSETS", ROOT.parent.parent / "slingo-android" / "app" / "src" / "main" / "assets"))
 OUT_JSON = ASSETS / "sign_model.json"
 OUT_BIN = ASSETS / "sign_lstm.bin"
 
